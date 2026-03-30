@@ -1,0 +1,33 @@
+Install uv
+
+Create new folder
+
+Open the folder in vs code
+
+Uv init .
+
+Uv add fastmcp
+
+Create a simple server
+
+Run the server uv run main.py
+----> fastmcp run main.py --transport http --host 0.0.0.0 --port 8000
+
+Test the server using mcp inspector
+----> uv run fastmcp dev inspector main.py
+
+Create a GitHub repo
+
+Git init
+
+git add .
+
+git commit -m "Initial commit: Simple MCP server"
+
+git remote add origin https://github.com/yourusername/simple-mcp-server.git
+
+git push -u origin main
+
+Create an account on FastMCP cloud
+
+Deploy on FastMCP cloud
